@@ -1,0 +1,3 @@
+{"src_ip":"172.18.15.3","src_port":43711,"start_ts":1793970487.8334858,"end_ts":1793970499.0715644,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":8,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":4.8}}
+{"src_ip":"172.18.15.2","src_port":47305,"start_ts":1793970489.3664806,"end_ts":1793970500.6078167,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":8,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":4.8}}
+{"src_ip":"172.18.15.1","src_port":41211,"start_ts":1793970485.3185508,"end_ts":1793970516.225685,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":8,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":4.8}}

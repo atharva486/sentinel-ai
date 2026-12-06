@@ -1,0 +1,333 @@
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=benign, generators running 115s)
+interrupted
+done: 4 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 115s)
+[enforce] rate=False conn=True reload_ok=True
+interrupted
+done: 46 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 95s)
+[enforce] rate=False conn=True reload_ok=True
+done: 158 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=flood, generators running 145s)
+[enforce] rate=False conn=True reload_ok=True
+done: 44 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 35s)
+[enforce] rate=True conn=True reload_ok=True
+done: 149 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=True reload_ok=True
+done: 140 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 35s)
+[enforce] rate=True conn=True reload_ok=True
+done: 127 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 35s)
+[enforce] rate=True conn=True reload_ok=True
+done: 134 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+interrupted
+done: 56 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 225 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 205s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 288 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 45s)
+[enforce] rate=True conn=True reload_ok=True
+done: 190 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 85s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 121 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 165s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 178 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 35s)
+[enforce] rate=True conn=False reload_ok=True
+done: 66 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+interrupted
+done: 66 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 205 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 95s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 166 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 159 decisions scored
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 167 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 153 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 35s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 154 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 195 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 95s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 120 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+done: 1293 decisions scored
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+[enforce] rate=False conn=True reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+
+=== Side log (off-the-wire labels) ===
+path: /home/atharva/l7-dos-defender/reports/runs/run_1793980871/side_log.jsonl
+rows: 113
+role counts: {'attack': 40, 'benign': 73}
+attack_type counts: {'benign': 73, 'slowloris': 40}
+first 5 rows:
+   {"src_ip":"172.18.15.5","src_port":42181,"start_ts":1793980878.460377,"end_ts":1793980908.7055767,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.3","src_port":37593,"start_ts":1793980877.682392,"end_ts":1793980912.7995777,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.20","src_port":48635,"start_ts":1793980883.8291845,"end_ts":1793980926.9328237,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.15","src_port":43867,"start_ts":1793980885.6965337,"end_ts":1793980929.155855,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.4","src_port":52207,"start_ts":1793980898.2211545,"end_ts":1793980930.3627818,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+
+=== Joined-truth evaluation (side log only) ===
+match rate: 96.6%  (113/117 decisions matched)
+TP=388 FP=211 TN=12 FN=1 unmatched=4
+attack recall: 99.7%
+benign FPR: 94.6188%
+per attack_type:
+  benign: total=223 TP=0 FP=211 TN=12 FN=0 recall=0.0% fpr=94.6188%
+  slowloris: total=389 TP=388 FP=0 TN=0 FN=1 recall=99.7% fpr=0.0000%
+done: 117 decisions scored  match_rate=96.6%
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/atharva/l7-dos-defender/dashboard/live.py:46: UserWarning: Artifact feature_order differs from current FEATURE_ORDER. Using artifact order: ['bytes_in', 'bytes_in_per_s', 'requests_per_s', 'packets_per_s', 'interarrival_mean', 'interarrival_std', 'interarrival_max', 'concurrent_conns', 'conns_per_second_opened', 'requests_per_conn_so_far', 'conn_age_s', 'stall_time_s', 'body_frac_sent', 'bytes_declared', 'body_drip_rate_bps', 'header_complete']
+  self.art = CalibrationResult.load(str(artifact_path))
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+[enforce] rate=True conn=True reload_ok=True
+
+=== Side log (off-the-wire labels) ===
+path: /home/atharva/l7-dos-defender/reports/runs/run_1793971758/side_log.jsonl
+rows: 189
+role counts: {'attack': 40, 'benign': 149}
+attack_type counts: {'benign': 149, 'slowloris': 40}
+first 5 rows:
+   {"src_ip":"172.18.15.9","src_port":34075,"start_ts":1793971772.9480662,"end_ts":1793971774.3508103,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.9","src_port":44805,"start_ts":1793971772.9480662,"end_ts":1793971777.5738637,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.18","src_port":45063,"start_ts":1793971766.9544451,"end_ts":1793971778.8828924,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.6","src_port":54215,"start_ts":1793971777.3272173,"end_ts":1793971779.3367074,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+   {"src_ip":"172.18.15.9","src_port":58673,"start_ts":1793971772.9480662,"end_ts":1793971779.8605595,"role":"benign","attack_type":"benign","tool":"generate.py","parameters":{"duration":125,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0}}
+
+=== Joined-truth evaluation (side log only) ===
+match rate: 41.5%  (189/455 decisions matched)
+TP=394 FP=2 TN=370 FN=4 unmatched=421
+attack recall: 99.0%
+benign FPR: 0.5376%
+per attack_type:
+  benign: total=372 TP=0 FP=2 TN=370 FN=0 recall=0.0% fpr=0.5376%
+  slowloris: total=398 TP=394 FP=0 TN=0 FN=4 recall=99.0% fpr=0.0000%
+done: 455 decisions scored  match_rate=41.5%
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/atharva/l7-dos-defender/dashboard/live.py:45: UserWarning: Artifact feature_order differs from current FEATURE_ORDER. Using artifact order: ['bytes_in', 'bytes_in_per_s', 'requests_per_s', 'packets_per_s', 'interarrival_mean', 'interarrival_std', 'interarrival_max', 'concurrent_conns', 'conns_per_second_opened', 'requests_per_conn_so_far', 'conn_age_s', 'stall_time_s', 'body_frac_sent', 'bytes_declared', 'body_drip_rate_bps', 'header_complete']
+  self.art = CalibrationResult.load(str(artifact_path))
+bringing the lab up ...
+lab is up: backend, flood-gen, redis, legit-loadgen, proxy, sandbox-backend, slow-gen
+adding source-IP pools (40 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=mixed, generators running 125s)
+[enforce] rate=True conn=False reload_ok=True
+
+=== Side log (off-the-wire labels) ===
+path: /home/atharva/l7-dos-defender/reports/runs/run_1794079794/side_log.jsonl
+rows: 1819
+role counts: {'attack': 243, 'benign': 1576}
+attack_type counts: {'benign_normal': 1576, 'flood': 23, 'slowloris': 220}
+first 5 rows:
+   {"src_ip":"172.18.17.6","src_port":45107,"start_ts":1794079798.9252768,"end_ts":1794079800.8786914,"role":"benign","attack_type":"benign_normal","tool":"generate.py","parameters":{"duration":158,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0,"sub_type":"normal","netem_delay_ms":0.0,"netem_rate_kbps":0.0}}
+   {"src_ip":"172.18.16.9","src_port":55821,"start_ts":1794079799.634449,"end_ts":1794079800.9303043,"role":"benign","attack_type":"benign_normal","tool":"generate.py","parameters":{"duration":102,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0,"sub_type":"normal","netem_delay_ms":0.0,"netem_rate_kbps":0.0}}
+   {"src_ip":"172.18.16.31","src_port":55287,"start_ts":1794079799.7459373,"end_ts":1794079803.2752142,"role":"benign","attack_type":"benign_normal","tool":"generate.py","parameters":{"duration":82,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0,"sub_type":"normal","netem_delay_ms":0.0,"netem_rate_kbps":0.0}}
+   {"src_ip":"172.18.17.6","src_port":33775,"start_ts":1794079798.9252768,"end_ts":1794079803.6167967,"role":"benign","attack_type":"benign_normal","tool":"generate.py","parameters":{"duration":158,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0,"sub_type":"normal","netem_delay_ms":0.0,"netem_rate_kbps":0.0}}
+   {"src_ip":"172.18.16.22","src_port":41507,"start_ts":1794079802.3004205,"end_ts":1794079804.0997128,"role":"benign","attack_type":"benign_normal","tool":"generate.py","parameters":{"duration":82,"think_lo":0.2,"think_hi":2.0,"slow_fraction":0.15,"stagger":75.0,"sub_type":"normal","netem_delay_ms":0.0,"netem_rate_kbps":0.0}}
+
+=== Joined-truth evaluation (side log only) ===
+match rate: 0.4%  (9/2015 decisions matched)
+TP=1 FP=0 TN=3 FN=5 unmatched=2006
+attack recall: 16.7%
+benign FPR: 0.0000%
+per attack_type:
+  benign_normal: total=3 TP=0 FP=0 TN=3 FN=0 recall=0.0% fpr=0.0000%
+  slowloris: total=6 TP=1 FP=0 TN=0 FN=5 recall=16.7% fpr=0.0000%
+done: 2015 decisions scored  match_rate=0.4%

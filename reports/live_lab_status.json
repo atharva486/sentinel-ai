@@ -1,0 +1,25 @@
+{
+  "updated": 1794121470.6215534,
+  "running": false,
+  "mode": "mixed",
+  "started": 1794121264.7046363,
+  "duration": 90,
+  "pid": 917091,
+  "no_enforce": true,
+  "decisions": 0,
+  "flows_seen": 1012,
+  "counters": {
+    "tp": 339,
+    "fp": 14,
+    "tn": 586,
+    "fn": 0,
+    "unknown": 1,
+    "observing": 72
+  },
+  "limits": {
+    "rate": false,
+    "conn": false
+  },
+  "side_log_path": "/home/atharva/l7-dos-defender/reports/runs/run_1794121264/side_log.jsonl",
+  "side_log_match_rate": 99.9
+}

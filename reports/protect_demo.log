@@ -1,0 +1,46 @@
+protect_demo: baseline (shadow) vs defended (enforcing)
+  mode=flood  duration/phase=40s  attack_ips=22  benign_ips=20
+
+=== phase A · baseline (no defence) ===
+    /home/atharva/l7-dos-defender/.venv/bin/python3.12 /home/atharva/l7-dos-defender/dashboard/live_lab.py --duration 40 --mode flood --ip-count 22 --benign-count 20 --req-per-conn 200 --also-benign --no-enforce
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (22 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=flood, generators running 45s)
+done: 66 decisions scored
+
+=== phase B · defended (nginx limits) ===
+    /home/atharva/l7-dos-defender/.venv/bin/python3.12 /home/atharva/l7-dos-defender/dashboard/live_lab.py --duration 40 --mode flood --ip-count 22 --benign-count 20 --req-per-conn 200 --also-benign
+/home/atharva/l7-dos-defender/.venv/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator IsotonicRegression from version 1.7.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+bringing the lab up ...
+lab is up: backend, flood-gen, legit-loadgen, proxy, slow-gen
+adding source-IP pools (22 attack, 20 benign) ...
+starting capture: /home/atharva/l7-dos-defender/captures/live_capture.pcap
+traffic launched (mode=flood, generators running 45s)
+[enforce] rate=True conn=True reload_ok=True
+done: 136 decisions scored
+
+==========================================================================
+PROTECTION PROOF  (measured from nginx access log, not our counters)
+==========================================================================
+class    | phase     |  requests |   2xx % |  429 % |  5xx % |  p95 ms
+--------------------------------------------------------------------------
+benign   | baseline  |       145 |    86.2 |    0.0 |    0.0 | 21078.0
+benign   | defended  |       187 |    89.3 |    0.0 |    0.0 | 34058.0
+slow     | baseline  |         0 |     0.0 |    0.0 |    0.0 |     0.0
+slow     | defended  |         0 |     0.0 |    0.0 |    0.0 |     0.0
+flood    | baseline  |     22000 |   100.0 |    0.0 |    0.0 |     8.0
+flood    | defended  |     21018 |    20.3 |   79.7 |    0.0 |     5.0
+==========================================================================
+attack (flood) served: 100.0%  ->  20.3%
+benign served:              86.2%  ->  89.3%
+benign rejected (429):      0.0%  (collateral check)
+attack suppressed: True | benign preserved: True
+
+wrote reports/protection_proof.json
